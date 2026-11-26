@@ -9,38 +9,38 @@ class Opensysml < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/opensysml-darwin-arm64.tar.gz"
-      sha256 "0f16d282ec50bfda916e74ef102e5b257bf2c9964f6e44df9db495db4fc96210"
+      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/opensysml-darwin-arm64.tar.gz"
+      sha256 "5830b25e3a40df2a22d23990a8392b1a84bc47e43ec76d99dacd95f910352074"
       resource "sysml-mcp" do
-        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/sysml-mcp-darwin-arm64.tar.gz"
-        sha256 "3735e126dc4a38c6d95d0f5ee9d7402acc2c6e7df96d7ec1fa752a9d51070ed2"
+        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/sysml-mcp-darwin-arm64.tar.gz"
+        sha256 "2335834e1137767b4ba7e502bab1a691249faa46706add6a56335b8021292ecf"
       end
     end
     on_intel do
-      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/opensysml-darwin-amd64.tar.gz"
-      sha256 "ec9a94bacb0da8fe8dea4936d8af8fabc053b7835d190982dccf0984a2610986"
+      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/opensysml-darwin-amd64.tar.gz"
+      sha256 "4d61cb96696558a2ec306b6411d27c1214aa248eabe96f1d3c3ebf30a73e3550"
       resource "sysml-mcp" do
-        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/sysml-mcp-darwin-amd64.tar.gz"
-        sha256 "a667a9ae8d555954b950627011f4549f8e5aba63f9e24dc1be34797fffa1600b"
+        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/sysml-mcp-darwin-amd64.tar.gz"
+        sha256 "a47b0d42102654a16d63e654e92913b2227c93a719bfdfb7696fe6b21da1c91d"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/opensysml-linux-arm64.tar.gz"
-      sha256 "49bc21ae340b1a65f35613b9f63bc10118b4e0392abace9b26924c625b1ca647"
+      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/opensysml-linux-arm64.tar.gz"
+      sha256 "6bdd3941c7b4a51d8b674845920a7d0bb0cdb06db164ab2081a6b570535d660e"
       resource "sysml-mcp" do
-        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/sysml-mcp-linux-arm64.tar.gz"
-        sha256 "1b7b43e00734a41216543df43ad4e6244543c3209ed7d40344433934800b76ed"
+        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/sysml-mcp-linux-arm64.tar.gz"
+        sha256 "6a7c76b7f4c080e8c96b5f3ac089d80f55a82608605998c9cdf8216b4463deb5"
       end
     end
     on_intel do
-      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/opensysml-linux-amd64.tar.gz"
-      sha256 "a091d9a110c4757357b093f2103f5a0fd04c5369490eda75b74cae8c466b5b5f"
+      url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/opensysml-linux-amd64.tar.gz"
+      sha256 "d7042ec89002c08e1b8103dcd0092f5d9040a882c1255091ed46f30fa7dfa45c"
       resource "sysml-mcp" do
-        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.12.1/sysml-mcp-linux-amd64.tar.gz"
-        sha256 "1118f37207b3fc5a67ad8bcd76c46e6ff349ec2d64d2df5412dc067677e169f8"
+        url "https://github.com/Open-MBEE/OpenSysML/releases/download/v0.13.0/sysml-mcp-linux-amd64.tar.gz"
+        sha256 "fb4f14efb6b8a15b9c6395c02ac2970975c4694307d5b17bad7a0b34739bf3f6"
       end
     end
   end
